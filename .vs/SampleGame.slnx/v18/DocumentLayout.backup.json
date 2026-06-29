@@ -1,0 +1,230 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\acer\\OneDrive\\Desktop\\2nd Semester\\Oops\\SampleGame\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5F1A5E86-91CF-4826-B1FB-AEC5BA3E19EE}|SampleGame.csproj|c:\\users\\acer\\onedrive\\desktop\\2nd semester\\oops\\samplegame\\bl\\roadbl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5F1A5E86-91CF-4826-B1FB-AEC5BA3E19EE}|SampleGame.csproj|solutionrelative:bl\\roadbl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F1A5E86-91CF-4826-B1FB-AEC5BA3E19EE}|SampleGame.csproj|C:\\Users\\acer\\OneDrive\\Desktop\\2nd Semester\\Oops\\SampleGame\\BL\\HurdleBL.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5F1A5E86-91CF-4826-B1FB-AEC5BA3E19EE}|SampleGame.csproj|solutionrelative:BL\\HurdleBL.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F1A5E86-91CF-4826-B1FB-AEC5BA3E19EE}|SampleGame.csproj|C:\\Users\\acer\\OneDrive\\Desktop\\2nd Semester\\Oops\\SampleGame\\BL\\GameObjectBL.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5F1A5E86-91CF-4826-B1FB-AEC5BA3E19EE}|SampleGame.csproj|solutionrelative:BL\\GameObjectBL.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F1A5E86-91CF-4826-B1FB-AEC5BA3E19EE}|SampleGame.csproj|C:\\Users\\acer\\OneDrive\\Desktop\\2nd Semester\\Oops\\SampleGame\\BL\\CoinBL.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5F1A5E86-91CF-4826-B1FB-AEC5BA3E19EE}|SampleGame.csproj|solutionrelative:BL\\CoinBL.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F1A5E86-91CF-4826-B1FB-AEC5BA3E19EE}|SampleGame.csproj|C:\\Users\\acer\\OneDrive\\Desktop\\2nd Semester\\Oops\\SampleGame\\bl\\bikebl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5F1A5E86-91CF-4826-B1FB-AEC5BA3E19EE}|SampleGame.csproj|solutionrelative:bl\\bikebl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F1A5E86-91CF-4826-B1FB-AEC5BA3E19EE}|SampleGame.csproj|C:\\Users\\acer\\OneDrive\\Desktop\\2nd Semester\\Oops\\SampleGame\\ui\\runninggameform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5F1A5E86-91CF-4826-B1FB-AEC5BA3E19EE}|SampleGame.csproj|solutionrelative:ui\\runninggameform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F1A5E86-91CF-4826-B1FB-AEC5BA3E19EE}|SampleGame.csproj|C:\\Users\\acer\\OneDrive\\Desktop\\2nd Semester\\Oops\\SampleGame\\ui\\runninggameform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5F1A5E86-91CF-4826-B1FB-AEC5BA3E19EE}|SampleGame.csproj|solutionrelative:ui\\runninggameform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\acer\\OneDrive\\Desktop\\2nd Semester\\Oops\\SampleGame\\bin\\DL\\GameObjectDL.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:bin\\DL\\GameObjectDL.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F1A5E86-91CF-4826-B1FB-AEC5BA3E19EE}|SampleGame.csproj|C:\\Users\\acer\\OneDrive\\Desktop\\2nd Semester\\Oops\\SampleGame\\UI\\GameOverForm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5F1A5E86-91CF-4826-B1FB-AEC5BA3E19EE}|SampleGame.csproj|solutionrelative:UI\\GameOverForm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F1A5E86-91CF-4826-B1FB-AEC5BA3E19EE}|SampleGame.csproj|C:\\Users\\acer\\OneDrive\\Desktop\\2nd Semester\\Oops\\SampleGame\\UI\\StartingForm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5F1A5E86-91CF-4826-B1FB-AEC5BA3E19EE}|SampleGame.csproj|solutionrelative:UI\\StartingForm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F1A5E86-91CF-4826-B1FB-AEC5BA3E19EE}|SampleGame.csproj|C:\\Users\\acer\\OneDrive\\Desktop\\2nd Semester\\Oops\\SampleGame\\ui\\gameoverform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5F1A5E86-91CF-4826-B1FB-AEC5BA3E19EE}|SampleGame.csproj|solutionrelative:ui\\gameoverform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F1A5E86-91CF-4826-B1FB-AEC5BA3E19EE}|SampleGame.csproj|C:\\Users\\acer\\OneDrive\\Desktop\\2nd Semester\\Oops\\SampleGame\\ui\\startingform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5F1A5E86-91CF-4826-B1FB-AEC5BA3E19EE}|SampleGame.csproj|solutionrelative:ui\\startingform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5F1A5E86-91CF-4826-B1FB-AEC5BA3E19EE}|SampleGame.csproj|C:\\Users\\acer\\OneDrive\\Desktop\\2nd Semester\\Oops\\SampleGame\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5F1A5E86-91CF-4826-B1FB-AEC5BA3E19EE}|SampleGame.csproj|solutionrelative:Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "RunningGameForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\acer\\OneDrive\\Desktop\\2nd Semester\\Oops\\SampleGame\\UI\\RunningGameForm.cs",
+              "RelativeDocumentMoniker": "UI\\RunningGameForm.cs",
+              "ToolTip": "C:\\Users\\acer\\OneDrive\\Desktop\\2nd Semester\\Oops\\SampleGame\\UI\\RunningGameForm.cs [Design]",
+              "RelativeToolTip": "UI\\RunningGameForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-29T15:29:52.341Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "BikeBL.cs",
+              "DocumentMoniker": "C:\\Users\\acer\\OneDrive\\Desktop\\2nd Semester\\Oops\\SampleGame\\BL\\BikeBL.cs",
+              "RelativeDocumentMoniker": "BL\\BikeBL.cs",
+              "ToolTip": "C:\\Users\\acer\\OneDrive\\Desktop\\2nd Semester\\Oops\\SampleGame\\BL\\BikeBL.cs",
+              "RelativeToolTip": "BL\\BikeBL.cs",
+              "ViewState": "AgIAADYAAAAAAAAAAAAqwFQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-29T13:15:13.744Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CoinBL.cs",
+              "DocumentMoniker": "C:\\Users\\acer\\OneDrive\\Desktop\\2nd Semester\\Oops\\SampleGame\\BL\\CoinBL.cs",
+              "RelativeDocumentMoniker": "BL\\CoinBL.cs",
+              "ToolTip": "C:\\Users\\acer\\OneDrive\\Desktop\\2nd Semester\\Oops\\SampleGame\\BL\\CoinBL.cs",
+              "RelativeToolTip": "BL\\CoinBL.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-29T13:16:37.956Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "GameObjectBL.cs",
+              "DocumentMoniker": "C:\\Users\\acer\\OneDrive\\Desktop\\2nd Semester\\Oops\\SampleGame\\BL\\GameObjectBL.cs",
+              "RelativeDocumentMoniker": "BL\\GameObjectBL.cs",
+              "ToolTip": "C:\\Users\\acer\\OneDrive\\Desktop\\2nd Semester\\Oops\\SampleGame\\BL\\GameObjectBL.cs",
+              "RelativeToolTip": "BL\\GameObjectBL.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAA2wCgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-29T13:16:39.97Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "HurdleBL.cs",
+              "DocumentMoniker": "C:\\Users\\acer\\OneDrive\\Desktop\\2nd Semester\\Oops\\SampleGame\\BL\\HurdleBL.cs",
+              "RelativeDocumentMoniker": "BL\\HurdleBL.cs",
+              "ToolTip": "C:\\Users\\acer\\OneDrive\\Desktop\\2nd Semester\\Oops\\SampleGame\\BL\\HurdleBL.cs",
+              "RelativeToolTip": "BL\\HurdleBL.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-29T13:16:41.723Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "RoadBL.cs",
+              "DocumentMoniker": "C:\\Users\\acer\\OneDrive\\Desktop\\2nd Semester\\Oops\\SampleGame\\BL\\RoadBL.cs",
+              "RelativeDocumentMoniker": "BL\\RoadBL.cs",
+              "ToolTip": "C:\\Users\\acer\\OneDrive\\Desktop\\2nd Semester\\Oops\\SampleGame\\BL\\RoadBL.cs",
+              "RelativeToolTip": "BL\\RoadBL.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-29T13:16:42.682Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "RunningGameForm.cs",
+              "DocumentMoniker": "C:\\Users\\acer\\OneDrive\\Desktop\\2nd Semester\\Oops\\SampleGame\\UI\\RunningGameForm.cs",
+              "RelativeDocumentMoniker": "UI\\RunningGameForm.cs",
+              "ToolTip": "C:\\Users\\acer\\OneDrive\\Desktop\\2nd Semester\\Oops\\SampleGame\\UI\\RunningGameForm.cs",
+              "RelativeToolTip": "UI\\RunningGameForm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8BAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-29T15:29:54.809Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "GameOverForm.cs",
+              "DocumentMoniker": "C:\\Users\\acer\\OneDrive\\Desktop\\2nd Semester\\Oops\\SampleGame\\UI\\GameOverForm.cs",
+              "RelativeDocumentMoniker": "UI\\GameOverForm.cs",
+              "ToolTip": "C:\\Users\\acer\\OneDrive\\Desktop\\2nd Semester\\Oops\\SampleGame\\UI\\GameOverForm.cs",
+              "RelativeToolTip": "UI\\GameOverForm.cs",
+              "ViewState": "AgIAADsAAAAAAAAAAAAAAEgAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-29T15:25:57.168Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "StartingForm.cs",
+              "DocumentMoniker": "C:\\Users\\acer\\OneDrive\\Desktop\\2nd Semester\\Oops\\SampleGame\\UI\\StartingForm.cs",
+              "RelativeDocumentMoniker": "UI\\StartingForm.cs",
+              "ToolTip": "C:\\Users\\acer\\OneDrive\\Desktop\\2nd Semester\\Oops\\SampleGame\\UI\\StartingForm.cs",
+              "RelativeToolTip": "UI\\StartingForm.cs",
+              "ViewState": "AgIAAEUAAAAAAAAAAAAAAF0AAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-29T15:24:34.293Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "GameObjectDL.cs",
+              "DocumentMoniker": "C:\\Users\\acer\\OneDrive\\Desktop\\2nd Semester\\Oops\\SampleGame\\bin\\DL\\GameObjectDL.cs",
+              "RelativeDocumentMoniker": "bin\\DL\\GameObjectDL.cs",
+              "ToolTip": "C:\\Users\\acer\\OneDrive\\Desktop\\2nd Semester\\Oops\\SampleGame\\bin\\DL\\GameObjectDL.cs",
+              "RelativeToolTip": "bin\\DL\\GameObjectDL.cs",
+              "ViewState": "AgIAAD8AAAAAMjMzMzMLwF4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-11T01:25:46.994Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "GameOverForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\acer\\OneDrive\\Desktop\\2nd Semester\\Oops\\SampleGame\\UI\\GameOverForm.cs",
+              "RelativeDocumentMoniker": "UI\\GameOverForm.cs",
+              "ToolTip": "C:\\Users\\acer\\OneDrive\\Desktop\\2nd Semester\\Oops\\SampleGame\\UI\\GameOverForm.cs [Design]",
+              "RelativeToolTip": "UI\\GameOverForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-29T15:25:53.103Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "StartingForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\acer\\OneDrive\\Desktop\\2nd Semester\\Oops\\SampleGame\\UI\\StartingForm.cs",
+              "RelativeDocumentMoniker": "UI\\StartingForm.cs",
+              "ToolTip": "C:\\Users\\acer\\OneDrive\\Desktop\\2nd Semester\\Oops\\SampleGame\\UI\\StartingForm.cs [Design]",
+              "RelativeToolTip": "UI\\StartingForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-29T15:24:26.608Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\acer\\OneDrive\\Desktop\\2nd Semester\\Oops\\SampleGame\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\acer\\OneDrive\\Desktop\\2nd Semester\\Oops\\SampleGame\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-29T14:38:06.018Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
